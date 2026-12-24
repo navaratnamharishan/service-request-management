@@ -3,7 +3,7 @@
 React + Spring Boot + MySQL prototype for a field service company. All data is fictional.
 
 ## Versions
-- Java 25 LTS, Maven 3.9+, Spring Boot 4.1.1
+- Java 21 LTS, Maven 3.9+, Spring Boot 4.1.1
 - MySQL 8.4
 - Node 22: react ^19.3.1, react-dom ^19.3.1, react-router-dom ^7.18.8, @vitejs/plugin-react ^6.4.0, vite ^8.4.5
 
